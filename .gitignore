@@ -1,0 +1,10 @@
+.DS_Store
+*.app/
+!Vendor/**
+__pycache__/
+# Saved libraries, block pages and downloads never belong here
+*.cache
+*.downloads
+last-refusal.txt
+library-*.json
+*.part
